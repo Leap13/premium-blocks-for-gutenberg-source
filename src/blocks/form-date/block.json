@@ -1,0 +1,98 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-date",
+    "title": "Form Date",
+    "description": "Create a form date.",
+    "category": "premium-blocks",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "keywords": ["date"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "type": "string",
+            "default": "Date"
+        },
+        "name": {
+            "type": "string"
+        },
+        "enableValidation": {
+            "type": "boolean",
+            "default": false
+        },
+        "validation": {
+            "type": "object",
+            "default": {
+                "from": {
+                    "year": "",
+                    "month": "",
+                    "day": ""
+                },
+                "to": {
+                    "year": "",
+                    "month": "",
+                    "day": ""
+                }
+            }
+        },
+        "showIcon": {
+            "type": "boolean",
+            "default": false
+        },
+        "imageID": {
+            "type": "number"
+        },
+        "imageURL": {
+            "type": "string"
+        },
+        "alt": {
+            "type": "string",
+            "default": ""
+        },
+        "iconTypeSelect": {
+            "type": "string",
+            "default": "icon"
+        },
+        "selectedIcon": {
+            "type": "string",
+            "default": "dashicons admin-site"
+        },
+        "lottieURl": {
+            "type": "string"
+        },
+        "loop": {
+            "type": "boolean",
+            "default": true
+        },
+        "reversedir": {
+            "type": "boolean",
+            "default": false
+        },
+        "svgUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "icons": {
+            "type": "array",
+            "default": [
+                {
+                    "size": "50",
+                    "width": "2",
+                    "title": "",
+                    "style": "default"
+                }
+            ]
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

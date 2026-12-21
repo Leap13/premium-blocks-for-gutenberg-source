@@ -1,0 +1,12 @@
+$pbBorderColor: #e1e1e1;
+
+.wp-block-premium-pricing-table {
+    box-sizing: border-box;
+}
+
+.premium-pricing-table {
+    position: relative;
+    padding: 20px;
+    border: 1px solid var(--pbg-global-color4, $pbBorderColor);
+    text-align: center;
+}

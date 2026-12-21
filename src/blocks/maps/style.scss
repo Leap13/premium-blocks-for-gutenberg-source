@@ -1,0 +1,40 @@
+.wp-block-premium-maps {
+    box-sizing: border-box;
+
+    .premium-map-container {
+        box-sizing: border-box;
+        overflow: hidden;
+
+        .gm-style {
+            & > * {
+                outline: none !important;
+                border: none !important;
+            }
+
+            button:focus {
+                outline: none;
+            }
+
+            [role="button"] {
+                outline: none;
+            }
+        }
+    }
+
+    .premium-maps__wrap__title {
+        margin: 0;
+    }
+
+    .premium-maps__wrap__desc {
+        margin: 0;
+        text-align: center;
+    }
+
+    .gm-style-iw-chr {
+        align-items: center;
+    }
+
+    .gm-style-iw-ch {
+        padding: 0;
+    }
+}

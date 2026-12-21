@@ -1,0 +1,23 @@
+{
+    "require": {
+        "squizlabs/php_codesniffer": "*",
+        "wp-cli/wp-cli-bundle": "^2.9"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^0.7",
+        "wp-coding-standards/wpcs": "^3.0",
+        "phpcompatibility/phpcompatibility-wp": "*",
+        "phpunit/phpunit": "^9.6"
+    },
+    "scripts": {
+        "lint:php": "phpcs --standard=phpcs.xml",
+        "lint:php:fix": "phpcbf --standard=phpcs.xml",
+        "test:php": "phpunit",
+        "make-pot": "wp i18n make-pot . languages/premium-blocks-for-gutenberg.pot"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

@@ -1,0 +1,13 @@
+diff --git a/node_modules/glob/sync.js b/node_modules/glob/sync.js
+index 10b0ed2..b3fa356 100644
+--- a/node_modules/glob/sync.js
++++ b/node_modules/glob/sync.js
+@@ -110,7 +110,7 @@ GlobSync.prototype._process = function (pattern, index, inGlobStar) {
+   var read
+   if (prefix === null)
+     read = '.'
+-  else if (isAbsolute(prefix) || isAbsolute(pattern.join('/'))) {
++  else if (isAbsolute(prefix) || isAbsolute(pattern.filter(function(p) { return typeof p === 'string'; }).join('/'))) {
+     if (!prefix || !isAbsolute(prefix))
+       prefix = '/' + prefix
+     read = prefix

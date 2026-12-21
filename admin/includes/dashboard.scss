@@ -1,0 +1,146 @@
+.pb-deactivation-popup {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    visibility: visible;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 999;
+
+    &.hidden {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .overlay {
+        position: relative;
+        padding: 20px;
+        background: #fff;
+        overflow: auto;
+        max-height: 90%;
+        max-width: 90%;
+        border-radius: 10px;
+        transform: translateY(0);
+    }
+
+    * {
+        transition: all 0.2s ease-in-out;
+    }
+
+    .close {
+        cursor: pointer;
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        top: 6px;
+        right: 6px;
+        width: 30px;
+        height: 30px;
+        color: #252c59;
+        background: #f7f7f7;
+        border: 0;
+        padding: 0;
+        border-radius: 10px;
+        z-index: 1;
+    }
+
+    .body {
+        position: relative;
+        display: block;
+        max-width: 360px;
+        background: #fff;
+        border-radius: 10px;
+
+        .title-wrap {
+            align-items: center;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .pb-img-wrap {
+            margin-right: 10px;
+        }
+
+        img {
+            width: 140px;
+        }
+
+        section {
+            margin-bottom: 10px;
+        }
+
+        .options-wrap {
+            padding: 10px;
+            border-radius: 10px;
+            background: #f3f3f3;
+
+            &:not([type="radio"]):not([type="checkbox"]) {
+                width: 100%;
+            }
+
+            textarea {
+                max-height: 150px;
+                min-height: 50px;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 5px;
+            }
+        }
+
+        .buttons-wrap {
+            text-align: right;
+        }
+
+        .pb-deactivate-btn {
+            color: rgb(60, 67, 74);
+            background-color: #f3f3f3;
+            border: 0;
+            padding: 8px 18px;
+            border-radius: 10px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease-in-out;
+            text-decoration: none;
+
+            &:hover {
+                color: #fff;
+                background-color: #00a5e5;
+            }
+
+            &:disabled,
+            &:disabled:hover {
+                color: #a7aaad;
+                background-color: #f3f3f3;
+                cursor: default;
+            }
+
+            & + .pb-deactivate-btn {
+                margin-left: 8px;
+            }
+        }
+
+        .options-wrap input[type="email"] {
+            width: 100%;
+        }
+
+        .pb-feedback-disclosure p {
+            max-width: 520px;
+            font-size: 12px;
+            color: #50575e;
+        }
+    }
+
+    .messages-wrap p {
+        margin: 5px 0;
+    }
+}
+
+.pb-deactivation-popup .options-wrap.pa-info-notice {
+    background-color: #f0f7ff !important;
+}

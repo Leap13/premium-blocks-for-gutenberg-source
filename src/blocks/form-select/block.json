@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-select",
+    "title": "Form Select",
+    "description": "Create a form select.",
+    "category": "premium-blocks",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "keywords": ["select"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "type": "string",
+            "default": "Select"
+        },
+        "items": {
+            "type": "array",
+            "default": [
+                {
+                    "label": "Option Name 1",
+                    "value": "option-value-1",
+                    "checked": false
+                },
+                {
+                    "label": "Option Name 2",
+                    "value": "option-value-2",
+                    "checked": false
+                },
+                {
+                    "label": "Option Name 3",
+                    "value": "option-value-3",
+                    "checked": false
+                }
+            ]
+        },
+        "name": {
+            "type": "string"
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

@@ -1,0 +1,39 @@
+.premium-star-ratings {
+    .premium-star-ratings-container {
+        display: inline-flex;
+    }
+
+    .premium-star-ratings-icons {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .premium-star-ratings-icon {
+        display: inline-flex;
+        position: relative;
+
+        svg {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    .premium-star-ratings-filled {
+        color: #f0ad4e;
+        position: relative;
+        z-index: 2;
+        transition: clip-path 0.3s ease;
+        fill: #f0ad4e;
+        stroke: none !important;
+    }
+
+    .premium-star-ratings-empty {
+        color: #c2c2c2a9;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        fill: none !important;
+    }
+}

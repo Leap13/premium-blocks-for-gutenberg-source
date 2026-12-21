@@ -1,0 +1,41 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-checkbox",
+    "title": "Form Checkbox",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "description": "Create a form checkbox.",
+    "category": "premium-blocks",
+    "keywords": ["checkbox"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "type": "string",
+            "default": "Checkbox"
+        },
+        "items": {
+            "type": "array",
+            "default": [
+                {
+                    "label": "Checkbox Name 1",
+                    "value": "checkbox-value-1",
+                    "checked": false
+                }
+            ]
+        },
+        "name": {
+            "type": "string"
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

@@ -1,0 +1,28 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-hidden",
+    "title": "Form Hidden",
+    "description": "Create a form hidden.",
+    "category": "premium-blocks",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "keywords": ["hidden"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string",
+            "default": "Hidden Field Name"
+        },
+        "value": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

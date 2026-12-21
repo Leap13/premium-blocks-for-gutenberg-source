@@ -1,0 +1,25 @@
+$pbBorderColor: #e1e1e1;
+
+.wp-block-premium-text {
+    box-sizing: border-box;
+}
+
+.block-editor-block-list__block.wp-block.premium-text {
+    border-color: var(--pbg-global-color4, $pbBorderColor);
+
+    .premium-text-wrap {
+        margin: 0;
+    }
+}
+
+.premium-text {
+    border-color: var(--pbg-global-color4, $pbBorderColor);
+    margin: 1em 0;
+
+    .premium-text-wrap {
+        margin: 0;
+    }
+    span.premium-text-wrap {
+        display: block;
+    }
+}

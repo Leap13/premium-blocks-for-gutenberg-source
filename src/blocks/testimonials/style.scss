@@ -1,0 +1,40 @@
+.wp-block-premium-testimonial {
+    box-sizing: border-box;
+}
+.premium-testimonial__wrap {
+    text-align: center;
+    background: transparent;
+    overflow: hidden;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+.premium-testimonial__container {
+    .premium-testimonial__upper {
+        position: absolute;
+        z-index: 1;
+        top: 40px;
+        left: 12px;
+        color: var(--pbg-global-color1, #0085ba);
+    }
+
+    .premium-testimonial__lower {
+        position: absolute;
+        z-index: 1;
+        right: 12px;
+        bottom: 40px;
+        color: var(--pbg-global-color1, #0085ba);
+    }
+
+    &:where(.premium-testimonial__upper, .premium-testimonial__lower) svg {
+        width: 2em;
+    }
+}
+
+.premium-testimonial__content {
+    padding: 20px;
+}

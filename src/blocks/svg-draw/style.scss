@@ -1,0 +1,40 @@
+.wp-block-premium-svg-draw {
+    box-sizing: border-box;
+}
+
+.premium-svg-draw {
+    .premium-icon {
+        width: auto;
+        height: auto;
+        vertical-align: middle;
+        margin: 0px;
+
+        svg {
+            pointer-events: auto;
+            box-sizing: content-box;
+        }
+
+        svg * {
+            fill: transparent;
+        }
+    }
+
+    .premium-icon-svg-class {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        svg {
+            pointer-events: auto;
+            box-sizing: content-box;
+        }
+
+        svg * {
+            fill: transparent;
+        }
+    }
+}
+
+.premium-icon-container {
+    text-align: center;
+}

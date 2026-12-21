@@ -1,0 +1,57 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-accept",
+    "title": "Form Accept",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "description": "Create a form accept.",
+    "category": "premium-blocks",
+    "keywords": [
+        "accept"
+    ],
+    "parent": [
+        "premium/container"
+    ],
+    "ancestor": [
+        "premium/form"
+    ],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "name": {
+            "type": "string"
+        },
+        "text": {
+            "type": "string",
+            "default": "I have read and agree to the Privacy Policy."
+        },
+        "enablePrivacy": {
+            "type": "boolean",
+            "default": false
+        },
+        "privacyLink": {
+            "type": "string",
+            "default": ""
+        },
+        "privacyLinkText": {
+            "type": "string",
+            "default": "Privacy Policy"
+        },
+        "privacyTarget": {
+            "type": "boolean",
+            "default": false
+        },
+        "privacyFollow": {
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

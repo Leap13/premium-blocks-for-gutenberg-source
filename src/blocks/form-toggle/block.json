@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-toggle",
+    "title": "Form Toggle",
+    "description": "Create a form toggle.",
+    "category": "premium-blocks",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "keywords": ["toggle"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "type": "string",
+            "default": "Toggle"
+        },
+        "value": {
+            "type": "string",
+            "default": ""
+        },
+        "name": {
+            "type": "string"
+        },
+        "onState": {
+            "type": "string",
+            "default": "On"
+        },
+        "offState": {
+            "type": "string",
+            "default": "Off"
+        },
+        "defaultState": {
+            "type": "boolean",
+            "default": false
+        },
+        "style": {
+            "type": "string",
+            "default": "rounded"
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}

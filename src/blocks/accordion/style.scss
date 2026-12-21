@@ -1,0 +1,111 @@
+.wp-block-premium-accordion {
+    box-sizing: border-box;
+}
+
+.premium-accordion {
+    padding: 15px;
+    .premium-accordion__title_wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left;
+        cursor: pointer;
+        overflow: hidden;
+        z-index: 1;
+        position: relative;
+        padding: 1em;
+        margin: 0;
+        -webkit-transition: background-color 0.3s ease-in-out;
+        -o-transition: background-color 0.3s ease-in-out;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .premium-accordion__title_text {
+        cursor: pointer;
+        margin: 0;
+        padding: 0;
+        -webkit-transition: color 0.3s ease-in-out;
+        -o-transition: color 0.3s ease-in-out;
+        transition: color 0.3s ease-in-out;
+    }
+
+    .premium-accordion__desc_wrap {
+        position: relative;
+        max-height: 5000px;
+        margin-bottom: 1em;
+        padding: 15px;
+        display: none;
+        font-size: 15px;
+
+        .premium-accordion__desc {
+            margin: 0;
+        }
+    }
+
+    .is-open {
+        display: block;
+    }
+
+    .premium-accordion__icon_wrap {
+        display: flex;
+        align-items: center;
+        margin-top: 0.1em;
+        -webkit-transition:
+            fill 0.3s ease-in-out,
+            background-color 0.3s ease-in-out;
+        -o-transition:
+            fill 0.3s ease-in-out,
+            background-color 0.3s ease-in-out;
+        transition:
+            fill 0.3s ease-in-out,
+            background-color 0.3s ease-in-out;
+    }
+
+    .premium-accordion__icon {
+        -webkit-transition: -webkit-transform 0.3s ease-in-out;
+        transition: -webkit-transform 0.3s ease-in-out;
+        -o-transition: transform 0.3s ease-in-out;
+        transition: transform 0.3s ease-in-out;
+        transition:
+            transform 0.3s ease-in-out,
+            -webkit-transform 0.3s ease-in-out;
+        -webkit-transform: rotate(180deg);
+        -ms-transform: rotate(180deg);
+        transform: rotate(180deg);
+
+        &.premium-accordion__closed {
+            -webkit-transform: rotate(0deg);
+            -ms-transform: rotate(0deg);
+            transform: rotate(0deg);
+        }
+    }
+
+    .premium-accordion__content_wrap {
+        margin-bottom: 10px !important;
+    }
+}
+
+.premium-accordion__title_wrap.premium-accordion__rtl {
+    -webkit-flex-direction: row-reverse;
+    flex-direction: row-reverse;
+}
+
+.premium-accordion__ltr.premium-accordion__in {
+    -webkit-flex-direction: row-reverse;
+    flex-direction: row-reverse;
+    justify-content: left;
+
+    .premium-accordion__icon_wrap {
+        margin-right: 0.4em;
+    }
+}
+
+.premium-accordion__rtl.premium-accordion__in {
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    justify-content: right;
+
+    .premium-accordion__icon_wrap {
+        margin-left: 0.4em;
+    }
+}

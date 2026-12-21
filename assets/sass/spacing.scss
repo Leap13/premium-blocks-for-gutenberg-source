@@ -1,0 +1,247 @@
+.premium-spacing-responsive {
+    .premium-spacing-responsive-outer-wrapper {
+        display: flex;
+        position: relative;
+        align-items: baseline;
+    }
+
+    header {
+        display: flex;
+        position: relative;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 8px;
+
+        .premium-title-wrap {
+            display: flex;
+            align-items: center;
+        }
+
+        .premium-slider-units {
+            font-size: 11px;
+            text-transform: uppercase;
+            margin: 0;
+
+            li.single-unit {
+                display: inline-block;
+                margin-left: 6px;
+                text-align: center;
+                user-select: none;
+                cursor: pointer;
+                margin-bottom: 0px;
+            }
+
+            li.single-unit.active {
+                font-weight: bold;
+                text-decoration: underline;
+                opacity: 1;
+            }
+        }
+    }
+
+    .input-wrapper {
+        .premium-spacing-wrapper {
+            display: flex;
+            align-items: initial;
+            justify-content: center;
+            padding: 0px;
+            margin: 0px;
+
+            li {
+                text-align: center;
+                -webkit-box-flex: 1;
+                -ms-flex: auto;
+                flex: auto;
+                margin: 0 1px;
+
+                &:first-child {
+                    margin: 0 1px 0 0;
+                }
+
+                &:last-child {
+                    margin: 0 0 0 2px;
+                }
+
+                input.premium-spacing-input {
+                    text-align: center;
+                    padding: 0 3px;
+                    width: 100% !important;
+                    height: 32px;
+                    border: 1px solid $option-border-color !important;
+                    border-radius: 0 !important;
+
+                    &:disabled {
+                        background: #f5f5f5;
+                    }
+                }
+
+                button {
+                    text-align: center;
+                    width: 100% !important;
+                    height: 32px;
+                    border: 1px solid $option-border-color !important;
+                    border-radius: 0 !important;
+                    background-color: #fff;
+                    font-size: 12px;
+                    cursor: pointer;
+                    padding: 6px 12px;
+                    margin: 0px;
+
+                    &:disabled {
+                        background: #f5f5f5;
+                    }
+                }
+
+                button.connected {
+                    display: inline-block;
+                    color: var(--wp-admin-theme-color);
+                }
+            }
+
+            span.premium-spacing-title {
+                font-size: 10px;
+                opacity: 0.75;
+                font-weight: 600;
+                display: block;
+                overflow-wrap: anywhere;
+            }
+
+            .premium-spacing-input-item-link {
+                .premium-spacing-connected {
+                    display: none;
+                    color: #444;
+                }
+
+                button {
+                    width: 35px;
+                    height: 30px;
+                    line-height: 30px;
+                    font-size: 14px;
+                    border: 1px solid $option-border-color;
+                    background-color: #fff;
+                    font-size: 12px;
+                    cursor: pointer;
+                }
+
+                button.disconnected {
+                    color: #50575e;
+                }
+            }
+
+            .premium-spacing-input-item-link.disconnected {
+                .premium-spacing-disconnected {
+                    display: none;
+                }
+
+                .premium-spacing-connected {
+                    display: inline-block;
+                    color: var(--wp-admin-theme-color);
+                }
+            }
+        }
+
+        .premium-spacing-wrapper.active {
+            display: flex;
+            align-items: initial;
+            justify-content: center;
+        }
+    }
+}
+
+.premium-spacing-responsive-wrapper {
+    margin-right: 6px;
+    width: 100% !important;
+}
+
+// RTL support for spacing controls
+[dir="rtl"] {
+    .premium-spacing-responsive {
+        header {
+            .premium-slider-units {
+                li.single-unit {
+                    margin-left: 0;
+                    margin-right: 6px;
+                }
+            }
+        }
+
+        .input-wrapper {
+            .premium-spacing-wrapper {
+                li:first-child {
+                    margin: 0 0 0 1px;
+                }
+
+                li:last-child {
+                    margin: 0 2px 0 0;
+                }
+            }
+        }
+    }
+
+    .premium-spacing-responsive-wrapper {
+        margin-right: 0;
+        margin-left: 6px;
+    }
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+    -webkit-appearance: textfield;
+}
+
+input[type="number"]:hover,
+input[type="number"]:focus {
+    -moz-appearance: auto;
+    appearance: auto;
+    opacity: 1;
+}
+
+.premium-btn-reset-wrap {
+    .premium-reset-btn {
+        display: flex;
+        width: 12px;
+        height: 12px;
+        padding: 0;
+        border: 0;
+        border: none;
+        outline: 0;
+        color: var(--wp-admin-theme-color);
+        background: 0 0;
+        box-shadow: none;
+        font-family: dashicons;
+        font-size: 12px;
+        -webkit-font-smoothing: antialiased;
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+
+        &:disabled {
+            color: rgba(0, 0, 0, 0.2);
+            cursor: default;
+        }
+
+        &::before {
+            content: "\f531";
+            transition: transform 0.3s ease;
+            transform: rotate(45deg);
+        }
+
+        &:hover {
+            box-shadow: none;
+            border: none;
+            background: transparent;
+
+            &:not(:disabled) {
+                &:before {
+                    transform: rotate(-45deg);
+                }
+            }
+        }
+
+        &:focus {
+            box-shadow: none;
+            border: none;
+            background: transparent;
+        }
+    }
+}

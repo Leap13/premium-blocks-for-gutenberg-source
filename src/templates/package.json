@@ -1,0 +1,59 @@
+{
+  "name": "templates",
+  "version": "1.0.0",
+  "description": "",
+  "license": "GPL-3.0-only",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npm run start:templates",
+    "build": "npm run build:templates",
+    "start:templates": "wp-scripts start index.js --output-path=../../templates/build/templates",
+    "build:templates": "wp-scripts build index.js --output-path=../../templates/build/templates"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "@wordpress/compose": "^7.45.0",
+    "@wordpress/core-data": "^7.45.0",
+    "@wordpress/data": "^10.45.0",
+    "@wordpress/element": "^8.0.1",
+    "@wordpress/scripts": "^32.1.0",
+    "immer": "^11.1.8",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-intersection-observer": "^10.0.3",
+    "react-masonry-css": "^1.0.16",
+    "react-redux": "^9.2.0",
+    "react-shadow": "^20.6.0",
+    "wp-scripts": "^0.0.1-security"
+  },
+  "overrides": {
+    "axios": "^1.14.1",
+    "basic-ftp": "^6.2.5",
+    "flatted": "^3.4.2",
+    "immutable": "^5.1.5",
+    "minimatch": "^9.0.7",
+    "node-forge": "^1.3.4",
+    "path-to-regexp": "^6.3.0",
+    "serialize-javascript": "^7.0.5",
+    "svgo": "^3.3.3",
+    "follow-redirects": "^1.16.0",
+    "postcss": "8.5.23",
+    "qs": "^6.15.1",
+    "uuid": "^14.0.0",
+    "webpack": "^5.105.0",
+    "webpack-dev-server": "^5.2.1",
+    "yaml": "^2.0.0",
+    "zod": "^4.6.7",
+    "adm-zip": "^0.6.1",
+    "body-parser": "^1.20.9",
+    "linkify-it": "^5.0.2",
+    "markdown-it": "^14.3.2",
+    "proxy-addr": "^2.0.8",
+    "@puppeteer/browsers": "^3.2.6"
+  },
+  "devDependencies": {
+    "postcss": "8.5.23"
+  }
+}

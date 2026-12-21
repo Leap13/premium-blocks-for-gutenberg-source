@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "version": "0.1.0",
+    "name": "premium/form-radio",
+    "title": "Form Radio",
+    "description": "Create a form radio.",
+    "category": "premium-blocks",
+    "textdomain": "premium-blocks-for-gutenberg",
+    "keywords": ["radio"],
+    "parent": ["premium/container"],
+    "ancestor": ["premium/form"],
+    "attributes": {
+        "blockId": {
+            "type": "string"
+        },
+        "required": {
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "type": "string",
+            "default": "Radio"
+        },
+        "name": {
+            "type": "string"
+        },
+        "items": {
+            "type": "array",
+            "default": [
+                {
+                    "label": "Option Name 1",
+                    "value": "radio-value-1",
+                    "checked": false
+                },
+                {
+                    "label": "Option Name 2",
+                    "value": "radio-value-2",
+                    "checked": false
+                }
+            ]
+        }
+    },
+    "editorScript": "pbg-blocks-js",
+    "editorStyle": "premium-blocks-editor-css"
+}
